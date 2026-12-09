@@ -12,6 +12,13 @@ precedence must stay in sync with _includes/publications.html. {%- endcomment -%
 {%- for link in site.data.publications -%}
 {%- if link.AC -%}{%- assign ij = ij | plus:1 -%}{%- elsif link.PROC -%}{%- assign iw = iw | plus:1 -%}{%- else -%}{%- assign ip = ip | plus:1 -%}{%- endif -%}
 {%- endfor -%}
+<div class="pub-counts">
+<abbr class="badge" style="background-color: #00008B;">{{ ij }} Journal</abbr>
+<abbr class="badge" style="background-color: #008B00;">{{ iw }} Proceedings</abbr>
+<abbr class="badge" markdown="1">{{ ip }} Preprint</abbr>
+<abbr class="badge" style="background-color: #555;">{{ ij | plus: iw | plus: ip }} Total</abbr>
+</div>
+
 {% for link in  site.data.publications %}
 {% if link.date != year %}{% assign year = link.date %} <h2>{{ year }}</h2>{% endif %}
 {% include publications.html %}
