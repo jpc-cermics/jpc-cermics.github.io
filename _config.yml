@@ -21,10 +21,10 @@ author: jpc
 
 navbar-links:
   Publications: "publications"
-  Books: "books"
 #  Old: "publications-old"	
   Courses: "courses"
   Nsp: "nsp"
+  ScicosLab: "scicoslab"
 #  Hobbies: "perso"
 #  Images: "images"
 

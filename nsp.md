@@ -34,6 +34,10 @@ A nice [tumbi picture](http://www.flickr.com/photos/14516334@N00/345009210) can 
 * It should compile on Linux, MacOSX-macports, MacOSX-homebrew, Windows-Cygwin, Windows-Mingwin native Win32.
 * A source version is available on Github
 
+#### Gallery
+
+{% include tabs-gallery.html items=site.data.nsp-gallery %}
+
 #### Benchmark 
 
 A few comparison tests between Matlab, Octave, Scilab and Nsp by [Bruno Pincon](http://www.iecn.u-nancy.fr/~pincon)
@@ -70,55 +74,11 @@ are available [here](bench.pdf) as a pdf document. The results are summerized he
 |insertion |  2.209 |  1.242 |  1.177 |  2.270 |  2.293|
 |!Total time (sec) | 164.36 |  36.24 |  36.45 |  60.26 |  66.31|
 
-#### Gallery 
-
-A Nsp graphic window embeded in a Gtk window with different widgets
-
-<a href="{{ '/assets/nsp-tiddly/graphics-demo.png' | relative_urk }}">
-	<img src="{{ '/assets/nsp-tiddly/graphics-demo-small.png' | relative_urk }}">
-</a>
-
-Build a Gtk widget in Nsp 
-
-<a href="{{ '/assets/nsp-tiddly/demogtk.png' | relative_urk }}">
-	<img src="{{ '/assets/nsp-tiddly/demogtk-small.png' | relative_urk }}">
-</a>
-
-Nsp matrix edition in a Gtk Widget.
-
-<a href="{{ '/assets/nsp-tiddly/gtk-widgets.png' | relative_urk }}">
-	<img src="{{ '/assets/nsp-tiddly/gtk-widgets-small.png' | relative_urk }}">
-</a>
-
-Nsp main window.
-
-<a href="{{ '/assets/nsp-tiddly/main-window.png' | relative_urk }}">
-	<img src="{{ '/assets/nsp-tiddly/main-window-small.png' | relative_urk }}">
-</a>
-
-Nsp help window.
-
-<a href="{{ '/assets/nsp-tiddly/help-window.png' | relative_urk }}">
-	<img src="{{ '/assets/nsp-tiddly/help-window-small.png' | relative_urk }}">
-</a>
-
-A screen snapshot on Windows. 
-
-<a href="{{ '/assets/nsp-tiddly/nsp-big.png' | relative_urk }}">
-	<img src="{{ '/assets/nsp-tiddly/nsp.png' | relative_urk }}">
-</a>
-
-A screen snapshot on Linux.
-
-<a href="{{ '/assets/nsp-tiddly/nsp-unix.png' | relative_urk }}">
-	<img src="{{ '/assets/nsp-tiddly/nsp-unix-small.png' | relative_urk }}">
-</a>
-
 ### Gtk and Nsp
 
 Next Figure gives the screen shot of a gtk window which is built and activated from Nsp. 
 
-<img src="{{ '/assets/nsp-tiddly/demogtk.png' | relative_urk }}">
+<img src="{{ '/assets/nsp-tiddly/demogtk.png' | relative_url }}">
 
 The graphic window is composed of a main window, a standard nsp 
 graphic window (which is itself a set of widgets) an adjustment 
@@ -301,22 +261,3 @@ function demo_dyn_graph_draw(id,value,colormap_id)
   if id1&lt;&gt;id then xset('window',id1);end 
 endfunction
 {% endhighlight %}
-
-#### ScicosLab
-
-ScicosLab (formerly ScilabGtk) is a free scientific computing environment based
-on Scilab 4 ("Legacy Scilab"). I developed it within the Scilab Group (INRIA
-Metalau and ENPC CERMICS). It came with a GTK interface, and its main purpose
-was to distribute the latest versions of Scicos, a block-diagram modeler and
-simulator for hybrid dynamical systems. Binaries were provided for Linux, macOS
-and Windows. ScicosLab 4.4 is the reference software of the book
-[Modeling and Simulation in Scilab/Scicos with ScicosLab 4.4](http://www.scicos.org/book.html)
-(S. L. Campbell, J.-P. Chancelier, R. Nikoukhah, Springer, 2010).
-
-[ScicosLab Home Page](scilab-gtk-tiddly/mine.html). ScicosLab is the new name of ScilabGtk.
--  [http://www.scilabgtk.org](http://www.scilabgtk.org)
--  [Code examples](code-book/index.html) from the book: [Modeling and Simulation in Scilab/Scicos](http://www.scicos.org/book.html)
--  [Scilab cvs and toolboxes binaries](scilab/scilab.htm)
--  [Scilab at Enpc](http://cermics.enpc.fr/scilab)
--  [Journée Scilab 15 Octobre 2003](http://cermics.enpc.fr/scilab/journee-scilab)
-

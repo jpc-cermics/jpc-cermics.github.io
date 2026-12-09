@@ -1,0 +1,28 @@
+- title: Graphique + widgets
+  caption: Une fenêtre graphique Nsp intégrée dans une fenêtre Gtk avec différents widgets.
+  small: /assets/nsp-tiddly/graphics-demo-small.png
+  big: /assets/nsp-tiddly/graphics-demo.png
+- title: Widget Gtk
+  caption: Construction d'un widget Gtk en Nsp.
+  small: /assets/nsp-tiddly/demogtk.png
+  big: /assets/nsp-tiddly/demogtk.png
+- title: Édition de matrice
+  caption: Édition d'une matrice Nsp dans un widget Gtk.
+  small: /assets/nsp-tiddly/gtk-widgets-small.png
+  big: /assets/nsp-tiddly/gtk-widgets.png
+- title: Fenêtre principale
+  caption: La fenêtre principale de Nsp.
+  small: /assets/nsp-tiddly/main-window-small.png
+  big: /assets/nsp-tiddly/main-window.png
+- title: Aide
+  caption: La fenêtre d'aide de Nsp.
+  small: /assets/nsp-tiddly/help-window-small.png
+  big: /assets/nsp-tiddly/help-window.png
+- title: Windows
+  caption: Copie d'écran sous Windows.
+  small: /assets/nsp-tiddly/nsp.png
+  big: /assets/nsp-tiddly/nsp-big.png
+- title: Linux
+  caption: Copie d'écran sous Linux.
+  small: /assets/nsp-tiddly/nsp-unix-small.png
+  big: /assets/nsp-tiddly/nsp-unix.png

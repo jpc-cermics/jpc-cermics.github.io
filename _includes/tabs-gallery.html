@@ -1,0 +1,43 @@
+{% comment %}
+  Galerie à onglets. Usage :
+  {% include tabs-gallery.html items=site.data.nsp-gallery %}
+  Chaque item : title, caption, small, big.
+{% endcomment %}
+<style>
+  .tabs-gallery {margin: 1.5em 0;}
+  .tabs-gallery .tg-tabs {display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 2px solid #ddd; margin: 0; padding: 0; list-style: none;}
+  .tabs-gallery .tg-tabs button {border: 1px solid #ddd; border-bottom: none; background: #f5f5f5; color: #555; padding: 6px 14px; border-radius: 6px 6px 0 0; cursor: pointer; font-size: .9em;}
+  .tabs-gallery .tg-tabs button:hover {background: #eaeaea;}
+  .tabs-gallery .tg-tabs button[aria-selected="true"] {background: #fff; color: #000; font-weight: 600; box-shadow: 0 2px 0 #fff; margin-bottom: -2px;}
+  .tabs-gallery .tg-panel {display: none; padding: 1em; border: 1px solid #ddd; border-top: none; text-align: center;}
+  .tabs-gallery .tg-panel.active {display: block;}
+  .tabs-gallery .tg-panel img {max-width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.2);}
+  .tabs-gallery .tg-panel p {margin: 0 0 .8em; color: #555; font-style: italic;}
+</style>
+<div class="tabs-gallery">
+  <div class="tg-tabs" role="tablist">
+    {% for it in include.items %}
+    <button type="button" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" data-tab="{{ forloop.index0 }}">{{ it.title }}</button>
+    {% endfor %}
+  </div>
+  {% for it in include.items %}
+  <div class="tg-panel{% if forloop.first %} active{% endif %}" role="tabpanel" data-panel="{{ forloop.index0 }}">
+    <p>{{ it.caption }}</p>
+    <a href="{{ it.big | relative_url }}"><img src="{{ it.small | relative_url }}" alt="{{ it.title }}" loading="lazy"></a>
+  </div>
+  {% endfor %}
+</div>
+<script>
+  document.querySelectorAll('.tabs-gallery').forEach(function (g) {
+    g.querySelectorAll('.tg-tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        g.querySelectorAll('.tg-tabs button').forEach(function (x) {
+          x.setAttribute('aria-selected', x === b ? 'true' : 'false');
+        });
+        g.querySelectorAll('.tg-panel').forEach(function (p) {
+          p.classList.toggle('active', p.dataset.panel === b.dataset.tab);
+        });
+      });
+    });
+  });
+</script>
