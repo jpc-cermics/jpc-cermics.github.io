@@ -42,6 +42,10 @@ carousels:
   <img src="{{ '/assets/images-books/img-book-birk.png' | relative_url }}">
 </a>
 
+### Publications
+
+See the list of [publications]({{ '/publications' | relative_url }}).
+
 ### Research Themes
 
 <style>
