@@ -244,6 +244,16 @@ book <em>Modeling and Simulation in Scilab/Scicos with ScicosLab 4.4</em>.</p>
 </div>
 
 <div class="sw">
+<h4>Scicos</h4>
+<p>Scicos 4.4, the block-diagram modeler and simulator for hybrid systems,
+as a standalone project.</p>
+<div class="links">
+<a href="https://nsp-project.github.io/scicos">Page</a>
+<a href="https://github.com/jpc-cermics/scicos-4.4">GitHub</a>
+</div>
+</div>
+
+<div class="sw">
 <h4>Coq / Rocq proofs</h4>
 <p>Formal proofs: conditional separation as a binary relation (Coq) and the
 Sands–Sauer–Woodrow theorem (Rocq/mathcomp).</p>
